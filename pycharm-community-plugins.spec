@@ -30,7 +30,7 @@
 %global ideavim_archive %{ideavim_name}-%{ideavim_version}
 
 Name:          %{appname}-plugins
-Version:       2026.3.0.1
+Version:       2026.3.1
 Release:       1%{?dist}
 
 Summary:       Plugins for intelligent Python IDE
@@ -71,6 +71,9 @@ cp -arf ./%{ideavim_name} %{buildroot}%{_javadir}/%{appname}/%{plugins_dir}/
 %{_javadir}/%{appname}/%{plugins_dir}/%{ideavim_name}
 
 %changelog
+* Tue Dec 08 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.1-1
+- Update compatible GitLink 5.0.2 and IdeaVIM 2.49.1 for PyCharm 2026.3.1
+
 * Fri Nov 20 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.0.1-1
 - Update compatible GitLink 5.0.2 and IdeaVIM 2.49.1 for PyCharm 2026.3.0.1
 
