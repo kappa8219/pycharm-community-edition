@@ -19,7 +19,7 @@
 %global __requires_exclude_from %{_javadir}/%{name}/jbr/.*|%{_javadir}/%{name}/lib/.*|%{_javadir}/%{name}/plugins/.*
 
 Name:          %{appname}-community
-Version:       2026.3.1
+Version:       2026.3.2
 Release:       1%{?dist}
 
 Summary:       Intelligent Python IDE
@@ -66,10 +66,10 @@ This package contains documentation for the Intelligent Python IDE.
 
 %prep
 %ifarch aarch64
-echo 'aa126537fdb2e2e9adf60fb069a509372eb60b82de562b9dd2e6f039ea7a95d1  %{SOURCE1}' | sha256sum --check
+echo 'd4334e679fc4a1cef03ae03207e645ad40959390738c374ac00379730c31302e  %{SOURCE1}' | sha256sum --check
 %setup -q -T -b 1 -n pycharm-oss
 %else
-echo '79c6c1403c9106c599ed579ad2a59a095d347b00b73fa12390db01fe34b4f3f2  %{SOURCE0}' | sha256sum --check
+echo '7300f70ab7ff7195d9a2fae831d5999b8c64d2d587e47498c7c992c4ffab6cbd  %{SOURCE0}' | sha256sum --check
 %setup -q -T -b 0 -n pycharm-oss
 %endif
 
@@ -127,7 +127,7 @@ tail -n +2 %{buildroot}%{_datadir}/java/pycharm-community/plugins/python-ce/help
 sed -i '1 i #!/usr/bin/env python3' %{buildroot}%{_datadir}/java/pycharm-community/plugins/python-ce/helpers/pycodestyle.py
 
 %check
-grep -Fx 'IMPLEMENTOR_VERSION="JBR-25.0.5.1+1-635.102-nomod"' %{buildroot}%{_javadir}/%{name}/jbr/release
+grep -Fx 'IMPLEMENTOR_VERSION="JBR-25.0.5.1+1-635.117-nomod"' %{buildroot}%{_javadir}/%{name}/jbr/release
 appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{name}.metainfo.xml
 desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 
@@ -146,6 +146,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %doc Install-Linux-tar.txt
 
 %changelog
+* Fri Dec 18 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.2-1
+- Update PyCharm to 2026.3.2 with bundled JBR JBR-25.0.5.1+1-635.117-nomod
+
 * Tue Dec 08 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.1-1
 - Update PyCharm to 2026.3.1 with bundled JBR JBR-25.0.5.1+1-635.102-nomod
 

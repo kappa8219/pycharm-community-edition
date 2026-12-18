@@ -24,13 +24,13 @@
 %global repmapper_archive %{repmapper_name}-%{repmapper_version}
 
 # https://plugins.jetbrains.com/plugin/164-ideavim/versions
-%global ideavim_version 2.49.1
-%global ideavim_id 1225302
+%global ideavim_version 2.50.0
+%global ideavim_id 1239039
 %global ideavim_name IdeaVIM
 %global ideavim_archive %{ideavim_name}-%{ideavim_version}
 
 Name:          %{appname}-plugins
-Version:       2026.3.1
+Version:       2026.3.2
 Release:       1%{?dist}
 
 Summary:       Plugins for intelligent Python IDE
@@ -56,7 +56,7 @@ GitLink and IdeaVim plugins for PyCharm Community Edition.
 
 %prep
 echo '97b177881f550f994072af7ce9dff784d7abd34c175359e437a9e5f575e5410c  %{SOURCE0}' | sha256sum --check
-echo '6ee8fa5f95461822686b7c281502b9f4c6acf02f5f95d3973fa483ac6924cbc1  %{SOURCE1}' | sha256sum --check
+echo '03cd04ddc7e187bc899162ddec25c70f8ad8861a50d651964c3b6fd2ddeeb5db  %{SOURCE1}' | sha256sum --check
 %setup -q -c -n %{appname}-%{version} -T -a 0 -a 1
 
 %install
@@ -71,6 +71,9 @@ cp -arf ./%{ideavim_name} %{buildroot}%{_javadir}/%{appname}/%{plugins_dir}/
 %{_javadir}/%{appname}/%{plugins_dir}/%{ideavim_name}
 
 %changelog
+* Fri Dec 18 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.2-1
+- Update compatible GitLink 5.0.2 and IdeaVIM 2.50.0 for PyCharm 2026.3.2
+
 * Tue Dec 08 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2026.3.1-1
 - Update compatible GitLink 5.0.2 and IdeaVIM 2.49.1 for PyCharm 2026.3.1
 
