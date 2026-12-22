@@ -1,6 +1,9 @@
 pycharm-community-edition
 =========================
 
+[![PyCharm Community COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/PyCharm/package/pycharm-community/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/PyCharm/package/pycharm-community/)
+[![PyCharm Community Plugins COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/PyCharm/package/pycharm-community-plugins/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/PyCharm/package/pycharm-community-plugins/)
+
 Repo builds `pycharm-community` 2026.2.4 for x86_64 on Fedora 43, 44,
 45, and Rawhide in `ok8219/PyCharm`. It retains the upstream bundled JetBrains
 Runtime `25.0.4.1+1-b508.41`, which JetBrains identifies as fixed for the
